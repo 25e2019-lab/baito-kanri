@@ -1,12 +1,40 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>アルバイト管理アプリ</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>アルバイト管理アプリ</h1>
+    <p>シフトと給料を管理します。</p>
+
+    <h2>シフトを登録</h2>
+
+    <div>
+        <label>日付</label>
+        <input type="date" id="date">
+
+        <label>勤務時間</label>
+        <input type="text" id="time" placeholder="例：17:00〜21:00">
+
+        <label>働く時間</label>
+        <input type="number" id="hours" placeholder="時間">
+
+        <label>時給</label>
+        <input type="number" id="wage" placeholder="円">
+
+        <button id="addBtn">登録</button>
+    </div>
+
+    <h2>シフト一覧</h2>
+    <ul id="shiftList"></ul>
+
+    <h2>給料の合計</h2>
+    <p id="total">0 円</p>
+
+    <script src="script.js"></script>
+</body>
 </html>
